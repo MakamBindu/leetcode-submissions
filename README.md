@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/MakamBindu/leetcode-submissions/tree/master/0066-plus-one) |
 | [0217-contains-duplicate](https://github.com/MakamBindu/leetcode-submissions/tree/master/0217-contains-duplicate) |
+| [1834-single-threaded-cpu](https://github.com/MakamBindu/leetcode-submissions/tree/master/1834-single-threaded-cpu) |
 ## Math
 |  |
 | ------- |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/MakamBindu/leetcode-submissions/tree/master/0217-contains-duplicate) |
+| [1834-single-threaded-cpu](https://github.com/MakamBindu/leetcode-submissions/tree/master/1834-single-threaded-cpu) |
 ## Linked List
 |  |
 | ------- |
@@ -26,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/MakamBindu/leetcode-submissions/tree/master/0876-middle-of-the-linked-list) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1834-single-threaded-cpu](https://github.com/MakamBindu/leetcode-submissions/tree/master/1834-single-threaded-cpu) |
 <!---LeetCode Topics End-->
