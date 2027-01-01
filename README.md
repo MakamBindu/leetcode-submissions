@@ -32,4 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1834-single-threaded-cpu](https://github.com/MakamBindu/leetcode-submissions/tree/master/1834-single-threaded-cpu) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MakamBindu/leetcode-submissions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/MakamBindu/leetcode-submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
