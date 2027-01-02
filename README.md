@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/MakamBindu/leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/MakamBindu/leetcode-submissions/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/MakamBindu/leetcode-submissions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/MakamBindu/leetcode-submissions/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/MakamBindu/leetcode-submissions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
